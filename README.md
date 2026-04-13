@@ -87,8 +87,7 @@ FUTURE_FS_02/
     └── delete_lead.php    # Delete handler
 ```
 
-## LinkedIn Post
-After deploying, post on LinkedIn and tag **@Future Interns** with `#futureinterns`
+Built with passion 🇪🇹 by **Gadisa Gutema**
 
 ---
-Built with passion 🇪🇹 by **Gadisa Gutema**
+
